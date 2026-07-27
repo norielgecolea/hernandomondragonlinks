@@ -4,6 +4,7 @@ import Image from "next/image";
 import {
   FaCheck,
   FaEnvelope,
+  FaFacebookF,
   FaGlobe,
   FaMapMarkerAlt,
   FaPhoneAlt,
@@ -23,6 +24,11 @@ const links = [
     name: "Address",
     icon: FaMapMarkerAlt,
     href: "https://maps.google.com/?q=Calle+Putol+Brgy.+Lamot+1+Calauan+Laguna+4012",
+  },
+  {
+    name: "Facebook",
+    icon: FaFacebookF,
+    href: "https://www.facebook.com/profile.php?id=61590559760704",
   },
 ];
 export default function Home() {
