@@ -1,0 +1,97 @@
+@import "tailwindcss";
+
+
+:root {
+  --background: #18181b;
+  --foreground: #ededed;
+  --font-geist-sans: Arial, Helvetica, sans-serif;
+  --font-geist-mono: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+  --font-hanken-grotesk: Arial, Helvetica, sans-serif;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+  --font-hanken: var(--font-hanken-grotesk);
+}
+@keyframes counterRotate {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(-360deg);
+  }
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: rgb(24, 24, 27);
+    --foreground: #ededed;
+  }
+}
+
+body {
+  background: #7cab72;
+  color: var(--foreground);
+  
+}
+
+.logo-placeholder {
+  display: grid;
+  width: 54px;
+  height: 54px;
+  place-items: center;
+  border: 2px solid #397946;
+  border-radius: 999px;
+  background:
+    linear-gradient(90deg, transparent 45%, rgba(57, 121, 70, 0.18) 45% 55%, transparent 55%),
+    radial-gradient(circle at 50% 18%, #ffffff 0 18%, transparent 19%),
+    #eef9ed;
+  color: #235d2d;
+  font-size: 1rem;
+  font-weight: 900;
+  letter-spacing: 0.02em;
+}
+
+.widdest{
+letter-spacing: 0.3rem;
+
+
+}
+
+.no-select {
+  user-select: none;
+  -webkit-user-select: none; /* For Safari */
+  -ms-user-select: none; /* For old Edge/IE */
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* 🌈 RGB Glow Animation */
+@keyframes rgbGlow {
+  0% { box-shadow: 0 0 5px #ff0000, 0 0 15px #ff0000; border-color: #ff0000; }
+  25% { box-shadow: 0 0 5px #00ff00, 0 0 15px #00ff00; border-color: #00ff00; }
+  50% { box-shadow: 0 0 5px #0000ff, 0 0 15px #0000ff; border-color: #0000ff; }
+  75% { box-shadow: 0 0 5px #ff00ff, 0 0 15px #ff00ff; border-color: #ff00ff; }
+  100% { box-shadow: 0 0 5px #ff0000, 0 0 15px #ff0000; border-color: #ff0000; }
+}
+
+
+.rgb-hover:hover {
+  animation: rgbGlow 2s linear infinite;
+  transition: transform 0.2s ease, box-shadow 0.3s ease;
+  transform: scale(1.03);
+}
